@@ -1,1 +1,0 @@
-Homework for Session 1 was to pick any simple problem that could be solved using TDD.

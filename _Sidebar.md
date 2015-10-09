@@ -1,2 +1,2 @@
 * [[Home]]
-    * [[Session 1|Seesion-1: TDD]]
+    * [[Seesion-1: TDD]]
